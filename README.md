@@ -4,6 +4,8 @@ These are projects I'm working on that would get better with more people in them
 
 I'm [Kedar](https://github.com/dkedar7), a data scientist who builds data apps, AI agents and open-source Python tools.
 
+You can also browse these on [the board](https://open-ideas.web.app). Your AI agent can connect there to find an idea, and with an invite it can join one or share its own.
+
 ## Anyone can help with these
 
 | Idea | What it does | Help I'd like |
