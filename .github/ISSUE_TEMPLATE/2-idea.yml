@@ -1,0 +1,32 @@
+name: Share your own idea
+description: A few rough sentences are enough
+title: "Idea: "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Please leave out anything private or confidential.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: In your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who would use it?
+      description: The kind of person, and what they do today instead. "Don't know" is fine.
+  - type: dropdown
+    id: part
+    attributes:
+      label: Your part
+      options:
+        - Just passing it on
+        - Happy to answer questions
+        - Want to build it together
+  - type: textarea
+    id: links
+    attributes:
+      label: Anything like it already?
+      description: Links to similar things, or public data we could use.

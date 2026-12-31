@@ -1,0 +1,20 @@
+name: Help with an idea
+description: Pick something from the list, or tell me what you found when you tried it
+title: "Help: "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Please leave out private details, including your home address.
+  - type: input
+    id: which
+    attributes:
+      label: Which idea?
+      placeholder: Everytap
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like to do, or what did you find?
+    validations:
+      required: true
